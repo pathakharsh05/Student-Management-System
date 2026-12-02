@@ -11,7 +11,9 @@ public class Main
         System.out.println(s2);
 
         s1.setName("karan");
-        s1.getName();
+
+
+        System.out.println(s1.getName());
         System.out.println(s1);
 
 

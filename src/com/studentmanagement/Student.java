@@ -65,7 +65,7 @@ public class Student
         @Override
         public String toString()
         {
-            return "Strudent{" +
+            return "Student{" +
                     "studentId=" + studentId +
                     ", name='" + name + '\'' +
                     ", age=" + age +
